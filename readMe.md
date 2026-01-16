@@ -1,2 +1,2 @@
-#demo
-Draduation project 1 training
+# demo
+graduation project 1 training!
